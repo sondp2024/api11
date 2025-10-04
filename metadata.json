@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TẠO ẢNH SHOP THỜI TRANG ĐỒNG PHỤC SONDP",
+  "description": "An application that allows users to create AI-based character images using the Gemini API. Users can upload reference images, provide descriptions, and generate new visuals.",
+  "requestFramePermissions": []
+}
